@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Havindu Hemal — Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Havindu Hemal — Full Stack/Frontend Developer. Projects, skills, services, and contact information." />
+    <meta name="theme-color" content="#7e22ce" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+</head>
+
+<body class="no-js">
+    <!-- Page Loader -->
+    <div id="loader" aria-hidden="true">
+        <div class="spinner" role="status" aria-label="Loading"></div>
+    </div>
+
+    <!-- Back to top -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top" title="Back to top">↑</button>
+
+    <!-- Header / Nav -->
+    <header class="site-header" role="banner">
+        <div class="container header-inner">
+            <a href="#home" class="logo" aria-label="Go to Home">
+                <span class="logo-mark" aria-hidden="true">▣</span>
+                <span class="logo-text">Havindu</span>
+            </a>
+
+            <nav class="nav" role="navigation" aria-label="Primary">
+                <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="primaryMenu"
+                    aria-label="Toggle navigation">☰</button>
+                <ul id="primaryMenu" class="nav-list">
+                    <li><a class="nav-link" href="#home">Home</a></li>
+                    <li><a class="nav-link" href="#about">About</a></li>
+                    <li><a class="nav-link" href="#services">Skills</a></li>
+                    <li><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                    <li><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode"
+                title="Toggle dark mode">🌙</button>
+        </div>
+    </header>
+
+    <main id="home" class="site-main" tabindex="-1">
+        <!-- Home Section -->
+        <section class="section home" aria-labelledby="home-title">
+            <div class="container split">
+                <div class="home-content">
+                    <h1 id="home-title">Hello, It's Me</h1>
+                    <h2 class="gradient">Havindu Hemal</h2>
+                    <h3>And I'm a <span id="typewriter" class="accent">Frontend Developer</span></h3>
+                    <p>
+                        I'm a web Designer with extensive experience for over 3 years. My
+                        expertise includes creating website designs, frontend development, and many more...
+                    </p>
+                    <div class="cta-row">
+                        <a class="btn primary" href="#about">More About Me</a>
+                    </div>
+                </div>
+                <div class="home-media">
+                    <div class="avatar">
+                        <img src="assets/img/profile-placeholder.jpg" alt="Portrait of Havindu Hemal" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about" aria-labelledby="about-title">
+            <div class="container split reverse">
+                <div class="about-media">
+                    <img class="framed" src="assets/img/profile-placeholder.jpg" alt="Havindu working at a desk" />
+                </div>
+                <div class="about-content">
+                    <h2 id="about-title">About Me</h2>
+                    <h3 class="accent">Full Stack Developer</h3>
+                    <p>
+                        I craft reliable, accessible, and performant web experiences using
+                        modern stacks. With 3+ years in UX/UI and engineering, I translate
+                        business goals into intuitive interfaces, balancing aesthetics,
+                        usability, and maintainable code. I focus on semantics, responsive
+                        design, and measurable outcomes.
+                    </p>
+                    <ul class="badges" aria-label="Highlighted skills">
+                        <li>UX Research</li>
+                        <li>Design Systems</li>
+                        <li>React</li>
+                        <li>TypeScript</li>
+                        <li>Accessibility</li>
+                    </ul>
+                    <div class="cta-row">
+                        <a class="btn outline" href="assets/Havindu-Hemal-CV.pdf" download>Download CV</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services / Skills Section -->
+        <section id="services" class="section services" aria-labelledby="services-title">
+            <div class="container">
+                <h2 id="services-title" class="center">My Services</h2>
+                <div class="grid cards">
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">🎨</div>
+                        <h3>UI/UX Design</h3>
+                        <p>Human-centered designs with consistent systems, wireframes, and prototypes that convert.</p>
+                        <button class="btn text">Learn More →</button>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">💻</div>
+                        <h3>Web Development</h3>
+                        <p>Responsive, accessible web apps using modern tooling and performance best practices.</p>
+                        <button class="btn text">Learn More →</button>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">📱</div>
+                        <h3>App Design</h3>
+                        <p>Mobile-first design and interactive prototypes for iOS/Android with platform patterns.</p>
+                        <button class="btn text">Learn More →</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio / Skills Section -->
+        <section id="portfolio" class="section portfolio" aria-labelledby="portfolio-title">
+            <div class="container split">
+                <div>
+                    <h2 id="portfolio-title">Professional Skills</h2>
+                    <div class="progress-list" aria-label="Professional skills with progress bars">
+                        <div class="progress-item">
+                            <div class="label">Creativity</div>
+                            <div class="progress" data-percent="90"><span class="value" aria-hidden="true">90%</span>
+                            </div>
+                        </div>
+                        <div class="progress-item">
+                            <div class="label">Communication</div>
+                            <div class="progress" data-percent="65"><span class="value" aria-hidden="true">65%</span>
+                            </div>
+                        </div>
+                        <div class="progress-item">
+                            <div class="label">Problem Solving</div>
+                            <div class="progress" data-percent="75"><span class="value" aria-hidden="true">75%</span>
+                            </div>
+                        </div>
+                        <div class="progress-item">
+                            <div class="label">Teamwork</div>
+                            <div class="progress" data-percent="85"><span class="value" aria-hidden="true">85%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>Technical Skills</h2>
+                    <div class="circle-skill-list" aria-label="Technical skills with circular indicators">
+                        <div class="circle-skill" data-percent="90">
+                            <div class="circle" aria-hidden="true"></div>
+                            <div class="circle-label">HTML
+                                <span class="circle-value" aria-hidden="true">90%</span>
+                            </div>
+                        </div>
+                        <div class="circle-skill" data-percent="80">
+                            <div class="circle" aria-hidden="true"></div>
+                            <div class="circle-label">CSS
+                                <span class="circle-value" aria-hidden="true">80%</span>
+                            </div>
+                        </div>
+                        <div class="circle-skill" data-percent="75">
+                            <div class="circle" aria-hidden="true"></div>
+                            <div class="circle-label">JavaScript
+                                <span class="circle-value" aria-hidden="true">75%</span>
+                            </div>
+                        </div>
+                        <div class="circle-skill" data-percent="50">
+                            <div class="circle" aria-hidden="true"></div>
+                            <div class="circle-label">Python
+                                <span class="circle-value" aria-hidden="true">50%</span>
+                            </div>
+                        </div>
+                        <div class="circle-skill" data-percent="75">
+                            <div class="circle" aria-hidden="true"></div>
+                            <div class="circle-label">React
+                                <span class="circle-value" aria-hidden="true">75%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact" aria-labelledby="contact-title">
+            <div class="container split">
+                <div class="contact-info">
+                    <h2 id="contact-title">Contact Me</h2>
+                    <h3 class="muted">Let's work Together</h3>
+                    <p>
+                        Open to freelance, full-time roles, and collaborations. Share some details about your project
+                        timeline, goals, and constraints.
+                    </p>
+                    <ul class="contact-list">
+                        <li><span aria-hidden="true">✉️</span> <a href="mailto:hello@example.com">hello@example.com</a>
+                        </li>
+                        <li><span aria-hidden="true">📞</span> <a href="tel:+1234567890">+1 234 567 890</a></li>
+                    </ul>
+                    <div class="socials" aria-label="Social media">
+                        <a class="social" href="#" aria-label="Facebook" title="Facebook">f</a>
+                        <a class="social" href="#" aria-label="Twitter" title="Twitter">t</a>
+                        <a class="social" href="#" aria-label="Instagram" title="Instagram">ig</a>
+                        <a class="social" href="#" aria-label="LinkedIn" title="LinkedIn">in</a>
+                    </div>
+                </div>
+
+                <form id="contactForm" class="contact-form" novalidate>
+                    <div class="form-row">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" autocomplete="name" required />
+                        <small class="error" id="error-name"></small>
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" autocomplete="email" required />
+                        <small class="error" id="error-email"></small>
+                    </div>
+                    <div class="form-row">
+                        <label for="subject">Subject</label>
+                        <input id="subject" name="subject" type="text" required />
+                        <small class="error" id="error-subject"></small>
+                    </div>
+                    <div class="form-row">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <small class="error" id="error-message"></small>
+                    </div>
+                    <button class="btn primary" type="submit" id="submitBtn">
+                        <span class="btn-label">Send Message</span>
+                        <span class="btn-loading" aria-hidden="true"></span>
+                    </button>
+                    <p class="form-status" role="status" aria-live="polite" id="formStatus"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year"></span> Havindu Hemal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>
